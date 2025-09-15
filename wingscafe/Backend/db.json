@@ -1,0 +1,56 @@
+{
+  "products": [
+    {
+      "id": 1757844738175,
+      "name": "Papa,Moroho & Pork",
+      "description": "Lunch",
+      "category": "Meal",
+      "price": "35",
+      "quantity": 2
+    },
+    {
+      "id": 1757844764905,
+      "name": "Papa,Moroho & chicken",
+      "description": "Lunch",
+      "category": "Meal",
+      "price": "30",
+      "quantity": "2"
+    },
+    {
+      "id": 1757848137327,
+      "name": "Doritos",
+      "description": "snack",
+      "category": "Snack",
+      "price": "29",
+      "quantity": 115
+    }
+  ],
+  "sales": [
+    {
+      "id": 1757848025954,
+      "productId": 1757844738175,
+      "quantity": 2,
+      "customerName": "Limpho Kuoe",
+      "date": "2025-09-14T11:07:05.954Z"
+    },
+    {
+      "id": 1757848166137,
+      "productId": 1757848137327,
+      "quantity": 4,
+      "customerName": "Lisebo Mokhutsoane",
+      "date": "2025-09-14T11:09:26.137Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1757848095493,
+      "name": "Limpho Kuoe",
+      "email": "limphokuoe@gmail.com"
+    },
+    {
+      "id": 1757848206097,
+      "name": "LiseboMokhutsoane",
+      "email": "mokhutswanelisebo@gmail.com"
+    }
+  ]
+}

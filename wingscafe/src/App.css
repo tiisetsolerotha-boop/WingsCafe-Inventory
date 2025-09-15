@@ -1,0 +1,153 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Page Layout */
+body {
+  background-color: #f5f5dc; 
+  color: #4e342e;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #4e342e; 
+  color: #f5f5dc;
+  padding: 1rem;
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Section Title */
+h2 {
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #d4a373; 
+  padding-bottom: 0.5rem;
+  color: #4e342e;
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+input, select {
+  padding: 0.7rem;
+  border: 1px solid #8d6e63; 
+  border-radius: 6px;
+  background-color: #fdfcf7;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #d4a373; 
+}
+
+button {
+  padding: 0.8rem;
+  background: #d4a373; 
+  color: #4e342e; 
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #8d6e63; 
+  color: white;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 0.8rem;
+  text-align: left;
+}
+
+table th {
+  background-color: #4e342e; 
+  color: #f5f5dc; 
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f6f2;
+}
+
+/* Dashboard Section */
+.dashboard {
+  text-align: center;
+  padding: 2rem;
+}
+
+.dashboard h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #4e342e; 
+}
+
+.dashboard p {
+  color: #8d6e63;
+  margin-bottom: 2rem;
+}
+
+/* Grid for cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* Individual Card */
+.card {
+  background: #d4a373; 
+  color: #4e342e; 
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease, background 0.2s ease;
+  cursor: pointer;
+}
+
+/* Card hover */
+.card:hover {
+  background: #8d6e63;
+  color: #fff;
+  transform: translateY(-5px);
+}
+
+/* Card icons */
+.card span {
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: 0.8rem;
+}
+
